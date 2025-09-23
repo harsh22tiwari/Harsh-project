@@ -3,11 +3,11 @@ using namespace std;
 
 int Long_cons_seq(vector<int> ar, int n)
 {
-    //Better soln:
-    /*sort(ar.begin(), ar.end());
+    //Better soln: T.C. = O( log n )
+    /*sort(ar.begin(), ar.end());    //O( log n )
     int count = 0;
     int maxi = INT_MIN;
-    for (int i = 0; i < n; i+if (ar[i] == ar[i + 1] - 1)
+    for (int i = 0; i < n; i+if (ar[i] == ar[i + 1] - 1)    //O(n)
         {+)
     {
            
@@ -21,7 +21,7 @@ int Long_cons_seq(vector<int> ar, int n)
     }
     return maxi+1;*/
 
-    //Optimal soln: 
+    //Optimal soln: //T.C. = O(3n)
     unordered_set <int> st;
 
     for(int i = 0; i < n; i++){
@@ -51,4 +51,5 @@ int Long_cons_seq(vector<int> ar, int n)
         int ans = Long_cons_seq(arry, n);
         cout << "The length of the longest consecutive sequence is : " << ans << endl;
         return 0;
+
     }
